@@ -1,0 +1,12 @@
+test_fr13_filter (__main__.QueueSqlTest.test_fr13_filter) ... ok
+test_fr19_start (__main__.QueueSqlTest.test_fr19_start) ... ok
+test_fr20_complete (__main__.QueueSqlTest.test_fr20_complete) ... ok
+test_fr21_checkin_deadline (__main__.QueueSqlTest.test_fr21_checkin_deadline) ... ok
+test_fr21_two_minutes (__main__.QueueSqlTest.test_fr21_two_minutes) ... ok
+test_fr22_close (__main__.QueueSqlTest.test_fr22_close) ... ok
+test_same_version_only_once (__main__.QueueSqlTest.test_same_version_only_once) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
